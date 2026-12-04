@@ -531,6 +531,15 @@ curl -O https://raw.githubusercontent.com/DAdjadj/klartion/main/docker-compose.y
     </div>
   </div>
 
+  <div class="bottom-card" id="stripe-payouts">
+    <div class="bottom-card-title">Stripe payouts</div>
+    <div class="bottom-card-desc">
+      <p>If you get paid through Stripe, Klartion can add each payout to your Notion database <strong>before it reaches your bank</strong>, dated the day it arrives, with Merchant &ldquo;Stripe&rdquo; and Status &ldquo;Expected&rdquo;. Sales still pending in Stripe show as an &ldquo;Estimate&rdquo; until Stripe makes the payout. When the bank deposit comes in, it takes over the same Notion page, so nothing shows twice.</p>
+      <p style="margin-top:10px;">In Stripe, go to <strong>Developers &rarr; API keys &rarr; Create secret key</strong>. Choose <strong>Building your own integration</strong>, then <strong>Custom permissions</strong>, set <strong>Balance</strong> and <strong>Payouts</strong> to <strong>Read</strong> and create the key.</p>
+      <p style="margin-top:10px;">Then, in Klartion, open the <strong>Bank</strong> page, choose <strong>Stripe payouts</strong>, paste the key and pick the bank Stripe pays into (connect that bank first). It uses one bank slot.</p>
+    </div>
+  </div>
+
 </div>
 
 <footer>
