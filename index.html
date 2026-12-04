@@ -403,6 +403,7 @@
       <li><b>Up to 2 bank accounts included.</b> Mix European and North American banks. Extra ones are &euro;10.</li>
       <li><b>Learns your categories.</b> Categorize a merchant once in Notion and new rows from it follow.</li>
       <li><b>eToro &amp; Binance.</b> Track your portfolio balance next to your bank accounts.</li>
+      <li><b>Stripe payouts before they land.</b> What Stripe is paying you shows up in Notion ahead of time, dated the day it reaches your bank, then the bank's deposit takes the same row over.</li>
       <li><b>Email when it matters.</b> A heads-up if a sync fails or a bank needs renewing.</li>
     </ul>
   </div>
@@ -456,6 +457,7 @@
         <li>2 bank accounts included</li>
         <li>Up to 2 machines</li>
         <li>eToro &amp; Binance balances</li>
+        <li>Stripe payouts ahead of time (uses 1 bank slot)</li>
         <li>Open source, inspect the code</li>
       </ul>
       <div class="actions">
@@ -482,6 +484,7 @@
       <details class="toggle"><summary>What happens when the trial ends?</summary><div class="answer"><p>Nothing is deleted, and your Notion database stays exactly as it is. Syncing pauses until you add a license: buy one for &euro;45, enter the key on the License page, and it starts again.</p></div></details>
       <details class="toggle"><summary>Do I have to log in to my bank again?</summary><div class="answer"><p>European banks ask you to renew open banking access every 90 to 180 days. Klartion emails you before it expires, and renewing takes one click and your bank login.</p></div></details>
       <details class="toggle"><summary>Can I connect more than one bank?</summary><div class="answer"><p>Yes. Two bank accounts are included, and you can mix European and North American banks on the same install. Extra slots are &euro;10 each from inside the app.</p></div></details>
+      <details class="toggle"><summary>I sell through Stripe. Can I see payouts before they reach my bank?</summary><div class="answer"><p>Yes. Connect Stripe on the Bank page and Klartion adds each payout to your Notion database, dated the day it reaches your bank, with Merchant &ldquo;Stripe&rdquo; and Status &ldquo;Expected&rdquo;. Sales still pending in Stripe show as an &ldquo;Estimate&rdquo; until Stripe makes the payout.</p><p>When the deposit reaches your bank, it takes over that same Notion page, so nothing shows twice and any category you picked stays. Klartion only reads from Stripe, using a read-only key you create, and it uses one bank slot.</p></div></details>
       <details class="toggle"><summary>I use Actual Budget, not Notion.</summary><div class="answer"><p>Then you want <a href="https://bridgebank.app" target="_blank" rel="noopener">Bridge Bank</a>, Klartion's sibling from the same maker. It brings your European bank into Actual Budget the same way.</p></div></details>
       <details class="toggle"><summary>I don't have Docker. Can you host it?</summary><div class="answer"><p>Not right now. Klartion runs in Docker, which is free and installs in a few minutes on a Mac, a Windows PC, a NAS or a Raspberry Pi, and the <a href="/getting-started">setup guide</a> walks you through every step. Stuck? Email <a href="mailto:support@david-alves.com">support@david-alves.com</a>.</p></div></details>
     </div>
